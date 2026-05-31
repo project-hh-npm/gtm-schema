@@ -1,0 +1,22 @@
+{
+  "name": "@gtm-schema/webview-bridge",
+  "version": "0.1.0",
+  "description": "Sync analytics identity between React Native and WebView — prevent duplicate events, stitch user sessions",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": { "@gtm-schema/core": "workspace:*" },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.73",
+    "react-native-webview": ">=13"
+  },
+  "devDependencies": { "typescript": "^5.0.0", "tsup": "^8.0.0" },
+  "keywords": ["react-native", "webview", "analytics", "gtm", "bridge", "deduplication"],
+  "license": "MIT"
+}

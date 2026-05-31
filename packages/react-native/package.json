@@ -1,0 +1,25 @@
+{
+  "name": "@gtm-schema/react-native",
+  "version": "0.1.0",
+  "description": "Type-safe multi-SDK analytics tracker for React Native — routes events to Firebase, Amplitude, Airbridge, Mixpanel simultaneously",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": { "@gtm-schema/core": "workspace:*" },
+  "peerDependencies": {
+    "react-native": ">=0.73",
+    "@react-native-firebase/analytics": "*"
+  },
+  "peerDependenciesMeta": {
+    "@react-native-firebase/analytics": { "optional": true },
+    "@amplitude/analytics-react-native": { "optional": true }
+  },
+  "devDependencies": { "typescript": "^5.0.0", "tsup": "^8.0.0" },
+  "keywords": ["react-native", "analytics", "gtm", "firebase", "amplitude", "airbridge"],
+  "license": "MIT"
+}

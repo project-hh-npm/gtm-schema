@@ -1,0 +1,16 @@
+{
+  "name": "gtm-schema",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Code-first GTM configuration management — define events as Zod schemas, auto-sync to GTM, type-safe tracking across web and React Native",
+  "scripts": {
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsup": "^8.0.0"
+  }
+}

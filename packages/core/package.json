@@ -1,0 +1,17 @@
+{
+  "name": "@gtm-schema/core",
+  "version": "0.1.0",
+  "description": "Core schema definition and type inference for gtm-schema",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "peerDependencies": { "zod": ">=3" },
+  "devDependencies": { "typescript": "^5.0.0", "tsup": "^8.0.0", "vitest": "^1.0.0" },
+  "keywords": ["gtm", "analytics", "schema", "zod", "typescript"],
+  "license": "MIT"
+}

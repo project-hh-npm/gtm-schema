@@ -1,0 +1,23 @@
+{
+  "name": "@gtm-schema/cli",
+  "version": "0.1.0",
+  "description": "CLI to sync gtm-schema event definitions to GTM container (auto-creates Variables, Triggers, Tags)",
+  "bin": { "gtm-schema": "dist/cli.js" },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/cli.ts src/index.ts --format cjs --dts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@gtm-schema/core": "workspace:*",
+    "commander": "^12.0.0",
+    "googleapis": "^140.0.0",
+    "ora": "^8.0.0",
+    "chalk": "^5.0.0"
+  },
+  "devDependencies": { "typescript": "^5.0.0", "tsup": "^8.0.0" },
+  "keywords": ["gtm", "cli", "google-tag-manager", "automation", "codegen"],
+  "license": "MIT"
+}
